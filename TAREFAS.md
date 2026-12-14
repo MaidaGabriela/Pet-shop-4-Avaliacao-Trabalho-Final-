@@ -10,3 +10,6 @@
 - Editar e apagar serviços
 - Editar e cancelar agendamentos
 - Edição de mais campos em pets, produtos e serviços
+- Salvar e carregar dados em arquivo Excel
+- IDs que não se repetem
+- Validação de data, hora e valores digitados
