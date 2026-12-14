@@ -4,3 +4,6 @@
 - Cadastro e listagem de serviços
 - Observações sobre os pets
 - Agendamento com verificação de horário
+## Atualizações
+- Menu principal com submenus de Pets, Produtos, Serviços e Agendamentos
+- Limpeza de tela e pausa entre as ações
