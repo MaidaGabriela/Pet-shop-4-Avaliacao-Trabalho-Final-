@@ -22,7 +22,7 @@ e agendar serviços sem conflito de horário para o mesmo funcionário.
 - Python 3.
 - Biblioteca openpyxl.
 - Inteligência Artifial.
-(A IA foi usada para ajudar a concertar erros que estavam acontecendo no trabalho.)
+(A IA foi usada para ajudar a consertar erros que estavam acontecendo no trabalho.)
 
 ## Como executar
 
