@@ -7,3 +7,6 @@
 ## Atualizações
 - Menu principal com submenus de Pets, Produtos, Serviços e Agendamentos
 - Limpeza de tela e pausa entre as ações
+- Editar e apagar serviços
+- Editar e cancelar agendamentos
+- Edição de mais campos em pets, produtos e serviços
