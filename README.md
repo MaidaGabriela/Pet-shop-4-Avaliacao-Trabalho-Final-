@@ -32,9 +32,9 @@ e agendar serviços sem conflito de horário para o mesmo funcionário.
 
 ## Integrantes
 
-Barbara Maria Coêlho da Silva Sá
-Isabelly do Carmo de Sousa
-Klarysse Carvalho dos Santos
-Kleislaine Santos Quirino
-Máida Gabriela Rodrigues Silva Rêgo
+- Barbara Maria Coêlho da Silva Sá
+- Isabelly do Carmo de Sousa
+- Klarysse Carvalho dos Santos
+- Kleislaine Santos Quirino
+- Máida Gabriela Rodrigues Silva Rêgo
 (Todas todas estão como colaboradoras do projeto, exceto a Klarysse, que não conseguiu criar uma conta no Git Hub por erro de sistema do site. A mensagem de:"Muitas pessoas estão acessando o login" persiste)
